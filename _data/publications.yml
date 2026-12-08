@@ -55,6 +55,20 @@
     - name: arXiv
       url: https://arxiv.org/abs/2511.05017
 
+- title: "Is it Position or Contamination? Deconstructing and Mitigating Contextual Positional Bias in Video Language Models"
+  authors: "S. Sarkar, G. Jagatap, D. Barch, P. A. Beerel, A. Fanelli"
+  venue: "Under review"
+  venue_short: "Under review"
+  year: 2026
+  type: review
+
+- title: "Controllable 3D Audio-Visual Scene Generation with Acoustic Mipmaps"
+  authors: "X. Li, D. Jin, G. Jagatap, A. Fanelli, R. Gao"
+  venue: "Under review"
+  venue_short: "Under review"
+  year: 2026
+  type: review
+
 - title: "SCOUT: Segment Curation for Optimal Understanding of Long-Form Videos"
   authors: "A. Majee, G. Jagatap, D. Chandran, R. Iyer, A. Fanelli"
   venue: "Under review"
